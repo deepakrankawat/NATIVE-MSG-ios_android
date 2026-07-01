@@ -1,0 +1,10 @@
+Error while reading cache, falling back to a full crawl:
+ Error: Unable to deserialize cloned data.
+    at deserialize (node:v8:469:14)
+    at DiskCacheManager.read (C:\Users\Lexocrates\LEX PROJECT\ANDROID\node_modules\metro-file-map\src\cache\DiskCacheManager.js:60:33)
+    at async FileMap.read (C:\Users\Lexocrates\LEX PROJECT\ANDROID\node_modules\metro-file-map\src\index.js:317:14)
+    at async C:\Users\Lexocrates\LEX PROJECT\ANDROID\node_modules\metro-file-map\src\index.js:208:25
+    at async DependencyGraph.ready (C:\Users\Lexocrates\LEX PROJECT\ANDROID\node_modules\metro\src\node-haste\DependencyGraph.js:94:5)
+    at async Bundler.ready (C:\Users\Lexocrates\LEX PROJECT\ANDROID\node_modules\metro\src\Bundler.js:62:5)
+    at async IncrementalBundler.ready (C:\Users\Lexocrates\LEX PROJECT\ANDROID\node_modules\metro\src\IncrementalBundler.js:310:5)
+    at async Server.ready (C:\Users\Lexocrates\LEX PROJECT\ANDROID\node_modules\metro\src\Server.js:1446:5)

@@ -1,0 +1,13 @@
+{
+  "about.mattermost": "Lexocrates",
+  "extension.no_memberships.description": "To share content, you'll need to be a member of a team on a Lexocrates server.",
+  "extension.no_servers.description": "To share content, you'll need to be logged in to a Lexocrates server.",
+  "invite_people_to_team.message": "Here's a link to collaborate and communicate with us on Lexocrates.",
+  "mobile.calls_mic_error": "To participate, open Settings to grant Lexocrates access to your microphone.",
+  "mobile.managed.not_secured.android": "This device must be secured with a screen lock to use Lexocrates.",
+  "mobile.managed.not_secured.ios": "This device must be secured with biometrics or passcode to use Lexocrates.\n\nGo to Settings > Face ID & Passcode.",
+  "mobile.server_upgrade.description": "\nA server upgrade is required to use Lexocrates. Please ask your System Administrator for details.\n",
+  "onboaring.welcome_description": "Lexocrates is the secure communication hub for Lexocrates Legal Services Pvt. Ltd.",
+  "rate.title": "Enjoying Lexocrates?",
+  "share_extension.channel_error": "You are not a member of a team on the selected server. Select another server or open Lexocrates to join a team."
+}

@@ -1,0 +1,3 @@
+[33m[1mWarning: [22mRoot-level [1m"expo"[22m object found. Ignoring extra keys in Expo config: "name", "displayName"
+[90mLearn more: https://expo.fyi/root-expo-object[0m[0m
+Skipping TypeScript setup: EXPO_NO_TYPESCRIPT_SETUP is enabled.

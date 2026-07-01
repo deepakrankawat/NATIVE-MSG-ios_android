@@ -1,0 +1,10 @@
+{
+  "name": "Lexocrates",
+  "displayName": "Lexocrates",
+  "expo": {
+    "scheme": "lexocrates",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

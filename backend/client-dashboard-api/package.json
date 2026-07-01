@@ -1,0 +1,14 @@
+{
+  "name": "lexocrates-client-dashboard-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "scripts": {
+    "check": "node --check src/config.mjs && node --check src/dashboard.mjs && node --check src/http.mjs && node --check src/server.mjs && node --test",
+    "start": "node --env-file-if-exists=.env src/server.mjs",
+    "test": "node --test"
+  }
+}

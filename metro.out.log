@@ -1,0 +1,87 @@
+
+> mattermost-mobile@2.41.0 start
+> react-native start --host 127.0.0.1
+
+
+Welcome to React Native v0.83
+Starting dev server on http://127.0.0.1:8081
+
+
+                        ▒▒▓▓▓▓▒▒
+                     ▒▓▓▓▒▒░░▒▒▓▓▓▒
+                  ▒▓▓▓▓░░░▒▒▒▒░░░▓▓▓▓▒
+                 ▓▓▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▓
+                 ▓▓░░░░░▒▓▓▓▓▓▓▒░░░░░▓▓
+                 ▓▓░░▓▓▒░░░▒▒░░░▒▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▒▒▒▒▓▓▓▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▓▓▓▓▓▓▓▓▒░░▓▓
+                 ▓▓▒░░▒▒▓▓▓▓▓▓▓▓▒░░░▒▓▓
+                  ▒▓▓▓▒░░░▒▓▓▒░░░▒▓▓▓▒
+                     ▒▓▓▓▒░░░░▒▓▓▓▒
+                        ▒▒▓▓▓▓▒▒
+
+
+                Welcome to Metro v0.83.7
+              Fast - Scalable - Integrated
+
+
+ INFO  Dev server ready. Press Ctrl+C to exit.
+ INFO  Key commands available:
+
+   r  - reload app(s)
+   d  - open Dev Menu
+   j  - open DevTools
+
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx ▓░░░░░░░░░░░░░░░ 6% (10/125)
+ BUNDLE  ./index.tsx ▓░░░░░░░░░░░░░░░ 10% (140/432)
+ BUNDLE  ./index.tsx ▓▓▓░░░░░░░░░░░░░ 19% (465/1085)
+ BUNDLE  ./index.tsx ▓▓▓░░░░░░░░░░░░░ 19% (576/1454)
+ BUNDLE  ./index.tsx ▓▓▓░░░░░░░░░░░░░ 20% (697/1697)
+ BUNDLE  ./index.tsx ▓▓▓░░░░░░░░░░░░░ 23% (1038/2204)
+ BUNDLE  ./index.tsx ▓▓▓▓░░░░░░░░░░░░ 28% (1389/2620)
+ BUNDLE  ./index.tsx ▓▓▓▓▓░░░░░░░░░░░ 35% (1710/2890)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓░░░░░░░░░░ 38% (2025/3273)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓░░░░░░░░░ 45% (2399/3563)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓░░░░░░░░ 50% (2852/4127)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓▓░░░░░░░ 57% (3415/4520)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 70% (3960/4729)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 76% (4397/5037)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 82% (4768/5759)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 82% (5033/6023)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 84% (5814/6316)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 91% (6295/6591)
+ BUNDLE  ./index.tsx ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 94% (6814/7022)
+ BUNDLE  ./index.tsx 
+ INFO  [1m[7m💡 JavaScript logs have moved![22m They can now be viewed in React Native DevTools. Tip: Type [1mj[22m in the terminal to open.[27m
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ INFO  Launching DevTools...
+
+ INFO  Launching DevTools...
+
+ INFO  Launching DevTools...
+
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ BUNDLE  ./index.tsx ░░░░░░░░░░░░░░░░ 0% (0/1)
+ BUNDLE  ./index.tsx 
+ INFO  Launching DevTools...
+ INFO  Launching DevTools...
+ INFO  Launching DevTools...
+
+
+
+ ERROR  [timeout] connection terminated with Device for app='com.lexocrates.chat' on device='vivo 1907 - 12 - API 31' after not responding for 60 seconds.

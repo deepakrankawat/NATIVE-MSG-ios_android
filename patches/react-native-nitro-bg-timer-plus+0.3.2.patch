@@ -1,0 +1,12 @@
+diff --git a/node_modules/react-native-nitro-bg-timer-plus/android/build.gradle b/node_modules/react-native-nitro-bg-timer-plus/android/build.gradle
+index 884a1d4..71c16dd 100644
+--- a/node_modules/react-native-nitro-bg-timer-plus/android/build.gradle
++++ b/node_modules/react-native-nitro-bg-timer-plus/android/build.gradle
+@@ -66,6 +66,7 @@ android {
+   externalNativeBuild {
+     cmake {
+       path "CMakeLists.txt"
++      version "4.1.2"
+     }
+   }
+ 

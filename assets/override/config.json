@@ -1,0 +1,6 @@
+{
+  "DefaultServerUrl": "https://msg.lexocrates.com",
+  "DefaultServerName": "Lexocrates",
+  "ClientDashboardApiUrl": "https://portal.lexocrates.com",
+  "AutoSelectServerUrl": true
+}
