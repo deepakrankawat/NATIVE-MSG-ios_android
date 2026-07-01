@@ -1,72 +1,106 @@
-# Mattermost Mobile v2
+# Lexocrates Mobile App
 
-- **Minimum Server versions:** Current ESR version (10.11.0+)
-- **Supported iOS versions:** 16.0+
-- **Supported Android versions:** 7.0+
+The mobile application for **Lexocrates Legal Services Pvt. Ltd.**, white-labeled and built on top of the **Mattermost Mobile v2** framework. 
 
-Mattermost is an open source Slack-alternative used by thousands of companies around the world in 21 languages. Learn more at [https://mattermost.com](https://mattermost.com).
+This app is configured to connect automatically to the Lexocrates chat server at **`https://msg.lexocrates.com`** and features fully customized branding (logos, icons, and themes) using Mattermost's assets override system.
 
-You can download our apps from the [App Store](https://mattermost.com/mattermost-ios-app/) or [Google Play Store](https://mattermost.com/mattermost-android-app/), or [build them yourself](https://developers.mattermost.com/contribute/mobile/build-your-own/). 
+---
 
-We plan on releasing monthly updates with new features - check the [changelog](https://github.com/mattermost/mattermost-mobile/blob/master/CHANGELOG.md) for what features are currently supported! 
+## Technical Specifications
 
-**Important:** If you self-compile the Mattermost Mobile apps you also need to deploy your own [Mattermost Push Notification Service](https://github.com/mattermost/mattermost-push-proxy/releases). 
+- **Default Server URL:** `https://msg.lexocrates.com` (Auto-selected at startup)
+- **Supported iOS Versions:** 16.0+
+- **Supported Android Versions:** 7.0+
+- **React Native Version:** 0.83.9 (New Architecture enabled)
 
-# How to Contribute
+---
 
-### Testing
+## Architecture & White-Labeling
 
-To help with testing app updates before they're released, you can:
+To keep upstream merges clean, the application utilizes the Mattermost `assets/override` merge path for custom branding:
+- Custom logos, splash screens, and app icons reside in `assets/override/`.
+- App configuration (like automatic server redirection) is managed through `assets/override/config.json`.
+- The asset generation script (`node scripts/generate-assets.js`) merges these custom overrides into native builds.
+- For a comprehensive list of all modified source files, assets, and bundle identifiers, see [LEXOCRATES_BRANDING.md](./LEXOCRATES_BRANDING.md).
 
-1. Sign up to be a beta tester
-   - [Android](https://play.google.com/apps/testing/com.mattermost.rnbeta)
-   - [iOS](https://testflight.apple.com/join/Q7Rx7K9P) - Open this link from your iOS device
-2. Install the `Mattermost Beta` app. New updates in the Beta app are released periodically. You will receive a notification when the new updates are available.
-3. File any bugs you find by filing a [GitHub issue](https://github.com/mattermost/mattermost-mobile/issues) with:
-   - Device information
-   - Repro steps
-   - Observed behavior (including screenshot / video when possible)
-   - Expected behavior
-4. (Optional) [Sign up for our team site](https://community.mattermost.com/signup_user_complete/?id=codoy5s743rq5mk18i7u5ksz7e&md=link&sbr=su)
-   - Join the [Native Mobile Apps channel](https://community.mattermost.com/core/channels/native-mobile-apps) to see what's new and discuss feedback with other contributors and the core team
-   
-You can leave the Beta testing program at any time:
-- On Android, [click this link](https://play.google.com/apps/testing/com.mattermost.rnbeta) while logged in with your Google Play email address used to opt-in for the Beta program, then click **Leave the program**. 
-- On iOS, access the `Mattermost Beta` app page in TestFlight and click **Stop Testing**.
+---
 
-### Contribute Code 
+## Development Setup
 
-1. Look in [GitHub issues](https://mattermost.com/pl/help-wanted-mattermost-mobile) for issues marked as [Help Wanted]
-2. Comment to let people know you’re working on it
-3. Follow [these instructions](https://developers.mattermost.com/contribute/mobile/developer-setup/) to set up your developer environment
-4. Join the [Native Mobile Apps channel](https://community.mattermost.com/core/channels/native-mobile-apps) on our team site to ask questions
+### Prerequisites
 
+1. **Node.js:** Ensure the version matches the one specified in `.node-version`.
+2. **Ruby:** Ensure the version matches `.ruby-version` (required for Bundler/CocoaPods).
+3. **iOS Development:** macOS, Xcode 15+, and CocoaPods.
+4. **Android Development:** Android Studio, Android SDK, and JDK 17.
 
+### 1. Install Dependencies
+Install all package dependencies without executing post-install scripts (this is useful to prevent failing native hooks before asset generation):
+```bash
+npm install --ignore-scripts
+```
 
-# Frequently Asked Questions
+### 2. Generate Brand Assets
+Merge the custom Lexocrates assets and configurations into the native iOS and Android build directories:
+```bash
+node scripts/generate-assets.js
+```
 
-### How is data handled on mobile devices after a user account is deactivated?
+### 3. Native Setup
+- **iOS CocoaPods:**
+  ```bash
+  npm run pod-install
+  ```
+- **Ruby Gems:**
+  ```bash
+  npm run ios-gems
+  ```
 
-App data is wiped from the device when a user logs out of the app. If the user is logged in when the account is deactivated, then within one minute the system logs the user out, and as a result all app data is wiped from the device.
+---
 
-### I need the code for the v1 version
+## Key Development Commands
 
-You can still access it! We have moved the code from master to the [v1 branch](https://github.com/mattermost/mattermost-mobile/tree/v1). Be aware that we will not be providing any more v1 versions or updates in the public stores.
+| Command | Description |
+| :--- | :--- |
+| `npm start` | Start the Metro Bundler |
+| `npm run ios` | Run the application on an iOS Simulator |
+| `npm run android` | Run the application on an Android Emulator |
+| `npm run tsc` | Run TypeScript type checking |
+| `npm run fix` | Run ESLint and auto-fix linting issues |
+| `npm run clean` | Clean build artifacts and caches |
 
-# Troubleshooting
+---
 
-### I keep getting a message "Cannot connect to the server. Please check your server URL and internet connection."
+## Build Instructions
 
-This sometimes appears when there is an issue with the SSL certificate configuration. 
+### Android Release Build
 
-To check that your SSL certificate is set up correctly, test the SSL certificate by visiting a site such as https://www.ssllabs.com/ssltest/index.html. If there’s an error about the missing chain or certificate path, there is likely an intermediate certificate missing that needs to be included.
+To build a release APK locally on Windows or macOS:
+```powershell
+# 1. Install and generate assets
+npm install --ignore-scripts
+node scripts/generate-assets.js
 
-Please note that the apps cannot connect to servers with self-signed certificates, consider using [Let's Encrypt](https://docs.mattermost.com/install/config-ssl-http2-nginx.html) instead. 
+# 2. Build via Gradle
+cd android
+.\gradlew.bat :app:assembleRelease
+```
 
-### I see a “Connecting…” bar that does not go away
+### Fastlane Builds
 
-If your app is working properly, you should see a grey “Connecting…” bar that clears or says “Connected” after the app reconnects. 
+Builds delegate to Fastlane via pre-configured environments:
+- **Android:** `cd fastlane && bundle exec fastlane --env lexocrates android build`
+- **iOS:** `cd fastlane && bundle exec fastlane --env lexocrates ios build`
 
-If you are seeing this message all the time, and your internet connection seems fine: 
+---
 
-Ask your server administrator if the server uses NGINX or another webserver as a reverse proxy. If so, they should check that it is configured correctly for [supporting the websocket connection for APIv4 endpoints](https://docs.mattermost.com/install/install-ubuntu-1604.html#configuring-nginx-as-a-proxy-for-mattermost-server). 
+## Troubleshooting
+
+### SSL Connection Failures
+> **Error:** *"Cannot connect to the server. Please check your server URL and internet connection."*
+- This usually indicates an issue with the SSL certificate configuration on the server.
+- Self-signed certificates are not supported. Use a trusted certificate authority like [Let's Encrypt](https://letsencrypt.org/).
+- Ensure the server proxy (e.g., NGINX) serves the full certificate chain (including intermediate certificates).
+
+### Persistent "Connecting..." Status
+- If the app shows a grey "Connecting..." bar that doesn't disappear, verify that the reverse proxy (NGINX/Apache) is correctly configured to support **WebSockets** for the APIv4 endpoints.
